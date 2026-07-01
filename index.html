@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Convite de Casamento</title>
+    <style>
+      :root {
+        --bg: #fffaf6;
+        --text: #4a3b34;
+        --accent: #c88b66;
+        --accent-dark: #8f5c41;
+        --border: #ead8c8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        background: linear-gradient(135deg, #fffaf6 0%, #f7ede4 100%);
+        color: var(--text);
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+
+      .card {
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+        max-width: 680px;
+        width: 100%;
+        padding: 40px 28px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 0.3em;
+        font-size: 0.8rem;
+        color: var(--accent-dark);
+        margin-bottom: 10px;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 4vw, 2.8rem);
+        margin: 0 0 10px;
+        color: var(--accent-dark);
+      }
+
+      .subtitle {
+        font-size: 1.05rem;
+        margin: 0 0 24px;
+      }
+
+      .details {
+        display: grid;
+        gap: 12px;
+        margin: 24px 0;
+        padding: 18px;
+        background: #fcf4ee;
+        border-radius: 14px;
+      }
+
+      .details div {
+        font-size: 1rem;
+      }
+
+      .message {
+        line-height: 1.7;
+        margin-bottom: 24px;
+      }
+
+      .actions {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 8px;
+      }
+
+      .photo-area {
+        width: 220px;
+        height: 220px;
+        margin: 0 auto 24px;
+        border: 2px dashed var(--border);
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        background: #fcf4ee;
+        overflow: hidden;
+      }
+
+      .photo-area img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .photo-area span {
+        color: var(--accent-dark);
+        font-size: 0.95rem;
+        text-align: center;
+        padding: 12px;
+      }
+
+      .button {
+        display: inline-block;
+        text-decoration: none;
+        background: var(--accent);
+        color: white;
+        padding: 12px 24px;
+        border-radius: 999px;
+        font-weight: 600;
+        transition: transform 0.2s ease, background 0.2s ease, padding 0.2s ease;
+      }
+
+      .button.secondary {
+        background: transparent;
+        color: var(--accent-dark);
+        border: 1px solid var(--accent);
+      }
+
+      .button:hover {
+        background: var(--accent-dark);
+        transform: scale(1.05);
+        padding: 14px 28px;
+      }
+
+      .button.secondary:hover {
+        background: #f8e7dc;
+        color: var(--accent-dark);
+      }
+
+      @media (max-width: 600px) {
+        .card {
+          padding: 28px 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <p class="eyebrow">Você está convidado</p>
+      <h1>Ana & João</h1>
+      <p class="subtitle">Vamos celebrar nosso dia especial juntos.</p>
+
+      <div class="photo-area">
+        <span>Coloque aqui a foto do casal</span>
+      </div>
+
+      <div class="details">
+        <div>📅 14 de setembro de 2026</div>
+        <div>🕓 16:00 horas</div>
+        <div>📍 Jardim das Flores, São Paulo</div>
+      </div>
+
+      <p class="message">
+        Sua presença será uma alegria enorme neste momento tão especial da nossa vida.
+        Esperamos compartilhar esse dia com você.
+      </p>
+
+      <div class="actions">
+        <a class="button" href="mailto:seuemail@email.com?subject=Confirmação%20de%20presença">
+          Confirmar presença
+        </a>
+        <a class="button secondary" href="presentes.html">
+          Lista de presentes
+        </a>
+      </div>
+    </main>
+  </body>
+</html>

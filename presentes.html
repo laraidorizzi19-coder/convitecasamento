@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Presentes</title>
+    <style>
+      :root {
+        --bg: #fffaf6;
+        --text: #4a3b34;
+        --accent: #c88b66;
+        --accent-dark: #8f5c41;
+        --border: #ead8c8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        background: linear-gradient(135deg, #fffaf6 0%, #f7ede4 100%);
+        color: var(--text);
+        min-height: 100vh;
+        padding: 24px;
+      }
+
+      .container {
+        max-width: 760px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+        padding: 32px 24px;
+      }
+
+      h1 {
+        text-align: center;
+        color: var(--accent-dark);
+        margin-top: 0;
+      }
+
+      p {
+        text-align: center;
+        line-height: 1.7;
+      }
+
+      .list {
+        display: grid;
+        gap: 14px;
+        margin-top: 24px;
+      }
+
+      .item {
+        padding: 16px;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: #fcf4ee;
+      }
+
+      .item strong {
+        display: block;
+        margin-bottom: 6px;
+        color: var(--accent-dark);
+      }
+
+      .back {
+        display: inline-block;
+        margin-top: 24px;
+        text-decoration: none;
+        color: var(--accent-dark);
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Lista de Presentes</h1>
+      <p>Obrigado por fazer parte deste momento especial. Aqui estão algumas ideias de presentes para o nosso lar.</p>
+
+      <div class="list">
+        <div class="item">
+          <strong>Jogo de panelas</strong>
+          Uma opção prática e muito útil para a casa nova.
+        </div>
+        <div class="item">
+          <strong>Liquidificador</strong>
+          Perfeito para quem gosta de cozinhar e preparar drinks em casa.
+        </div>
+        <div class="item">
+          <strong>Vinho ou espumante</strong>
+          Uma linda lembrança para comemorar esse dia.
+        </div>
+        <div class="item">
+          <strong>Cesta de café da manhã</strong>
+          Um presente delicado e acolhedor para o casal.
+        </div>
+      </div>
+
+      <a class="back" href="index.html">← Voltar ao convite</a>
+    </main>
+  </body>
+</html>
